@@ -1,1 +1,1 @@
-Welcome to the vue-rails-app wiki!
+# このアプリのドキュメント is here!
