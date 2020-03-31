@@ -62,14 +62,14 @@ git pull [remote-repo-name] [branch-name]
 
 ## issue
 
-### Label
+#### Label
 issueを分類するためにラベルを作って貼れる。
 
-### MileStone
+#### MileStone
 〜日にリリースしたいのでそれまでにこのissueを終了させるなど、  
 日程を管理するやつだと思う。(←使ったことないw)
 
-### Assign
+#### Assign
 誰のタスクかをここで指定できる。
 
 ## network
