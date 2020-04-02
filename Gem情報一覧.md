@@ -49,3 +49,10 @@ data.save
 
 #### reload!
 再起動
+
+<br/>
+
+## jbuilder
+
+#### 用途
+Issue #
