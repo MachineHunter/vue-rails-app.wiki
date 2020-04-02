@@ -55,4 +55,4 @@ data.save
 ## jbuilder
 
 #### 用途
-Issue #
+[Issue #5](https://github.com/KazuMatsuHack9981/vue-rails-app/issues/5)ではコントローラーに直接jsonを書き込んだが、
