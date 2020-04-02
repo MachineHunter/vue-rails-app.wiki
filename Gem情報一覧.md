@@ -55,4 +55,4 @@ data.save
 ## jbuilder
 
 #### 用途
-[Issue #5](https://github.com/KazuMatsuHack9981/vue-rails-app/issues/5)ではコントローラーに直接jsonを書き込んだが、
+[Issue #5](https://github.com/KazuMatsuHack9981/vue-rails-app/issues/5)ではコントローラーに直接jsonを書き込んだが、jbuilderを使うと、別の拡張子が’json.jbuilder’となってるファイルに、より簡単な書き方でjsonを書くことができる。
