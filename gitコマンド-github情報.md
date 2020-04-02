@@ -94,6 +94,18 @@ githubで使えるmarkdownはちょっと拡張されてて、例えば
 * [ ] item1
 * [x] item2
 
+他には、コードブロックの３連バッククオートの後ろに言語名を付与することで、シンタックスハイライトが掛かるとか。
+~~~
+```js
+let hoge = "hoge";
+function doSomething(arg) {return arg + 10;}
+```
+~~~
+```js
+let hoge = "hoge";
+function doSomething(arg) {return arg + 10;}
+```
+
 ## gist
 なんか適当に書いたコードとかをためておける場所。  
 長いエラーログとか、ちょっとしたコードを共有したいときにgistに載っけて共有すると、  
