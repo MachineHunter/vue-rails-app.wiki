@@ -30,7 +30,11 @@ git commit -m "commit message"
 git diff HEAD master
 git diff [commit id1] [commit id2]
 ```
-など、いろんなファイルの差分が確認できる。
+など、いろんなファイルの差分が確認できる。  
+また、別ブランチ間の特定のファイルについての差分を見たいときは以下のコマンド。
+```
+git diff branch1..branch2 -- file
+```
 
 ## git rebase
 ```
