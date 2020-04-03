@@ -52,12 +52,21 @@ git reset --hard [commit id]
 コミットのIDは`git log`で確認するが、そのコミットよりも過去のコミットしか表示されないので、  
 未来のコミットに行きたいときは`git reflog`をして確かめる。
 
+また、以下のコマンドで間違えてaddしてしまったファイルを、  
+ステージから外すことができる。
+```
+git reset HEAD [file]
+```
+
 ## git pull
 ```
 git pull [remote-repo-name] [branch-name]
 ```
 **指定したブランチの内容をローカルにマージ。**  
 `git fetch`とかもあるが、`pull`は`fetch+merge`と等価。
+
+## git commit --amend
+コミットメッセージを変更することができる。
 
 <br/>
 
