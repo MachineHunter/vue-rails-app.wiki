@@ -93,3 +93,53 @@ rspecはRAILS_ENV=testのテスト用の環境で動いているため、普段�
 
 #### 使い方
 [これ参照](https://github.com/KazuMatsuHack9981/my_memos/blob/master/rails/factorybot.md)
+
+<br/>
+
+## rubocop
+
+#### 用途
+インデント崩れや括弧、命名規則などを修正する静的解析ツール。以下は修正用のコマンド。
+
+#### メソッドの括弧
+```
+rubocop -a --only Style/DefWithParentheses,\
+Style/MethodCallParentheses,\
+Style/MethodDefParentheses
+```
+
+#### インデント崩れ
+```
+rubocop -a --only Style/IndentationConsistency,\
+Style/IndentationWidth,\
+Style/MultilineOperationIndentation
+```
+
+#### 空行
+```
+rubocop -a --only Style/EmptyLineBetweenDefs,\
+Style/EmptyLines,\
+Style/EmptyLinesAroundAccessModifier,\
+Style/EmptyLinesAroundBlockBody,\
+Style/EmptyLinesAroundClassBody,\
+Style/EmptyLinesAroundMethodBody,\
+Style/EmptyLinesAroundModuleBody,\
+Style/TrailingBlankLines
+```
+
+#### コロン/カンマの前後スペース
+```
+rubocop -a --only 
+Style/SpaceAfterColon,\
+Style/SpaceAfterComma,\
+Style/SpaceAfterNot,\
+Style/SpaceAfterSemicolon,\
+Style/SpaceAroundEqualsInParameterDefault,\
+Style/SpaceBeforeSemicolon
+```
+
+#### 行末スペース
+```
+rubocop -a --only Style/TrailingWhitespace
+```
+
