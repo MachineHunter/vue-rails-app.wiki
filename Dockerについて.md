@@ -27,3 +27,15 @@ railsを含んだubuntuとかapacheが入ったiosみたいな大元の設定/�
 * d images：Dockerイメージ一覧表示
 * d rm [container id]：コンテナ削除
 * d rmi [image id]：イメージ削除
+
+<br/>
+
+## docker-composeのupとかbuildとかの違い
+||image構築|コンテナ構築|コンテナ起動|
+|:-:|:-:|:-:|:-:|
+|build|〇|×|×|
+|up|△|〇|〇|
+|start|×|×|〇|
+|run|〇|〇|〇|
+
+詳しくは[この記事](https://qiita.com/tegnike/items/bcdcee0320e11a928d46)参照
